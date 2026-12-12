@@ -1,4 +1,4 @@
-Autonomous Mars Rover Fault Protection System (ROS 2)
+# Autonomous Mars Rover Fault Protection System (ROS 2)
 
 A multi-node ROS 2 Python autonomy architecture simulating onboard spacecraft telemetry streaming, real-time anomaly detection, and autonomous SAFE_MODE fault recovery.
 
@@ -20,14 +20,14 @@ Tech Stack
 How to Run
 
 bash
-# Build the workspace
+build the workspace
 cd ~/ros2_ws
 colcon build
 source install/setup.bash
 
-# Terminal 1: Start onboard sensor telemetry
+Terminal 1: Start onboard sensor telemetry
 ros2 run rover_autonomy rover_sensors
 
-# Terminal 2: Start autonomous fault monitor
+terminal 2: Start autonomous fault monitor 
 ros2 run rover_autonomy fault_monitor
 Use code with caution.
